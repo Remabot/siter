@@ -1,0 +1,278 @@
+
+@import url(https://dl.dafont.com/dl/?f=black_monster);
+@import url(hhttps://dl.dafont.com/dl/?f=manga_style);
+
+*{
+    font-family: black_monster, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+body {
+    margin: 0 auto;
+}
+
+/* tete de page  */
+
+header.header1 {
+    display: flex;
+   align-items: center;
+    background-color: #ce9212;
+}
+header.header1 img {
+    width: 80px;
+}
+
+section.top-page {
+    background: url("../images/abstract-background-1920x1200-11753.jpeg");
+    background-size: cover;
+    height: 80vh;
+    padding: 25px;
+}
+
+/*page de bievenue (landing page) */
+
+.landing-page {
+    padding: 20px 50px;
+}
+.big-title {
+    color: rgb(255, 255, 255);
+    font-size: 3em;
+    text-align: center;
+    margin-top: 20px;
+    font-family:'mangastyle',cursive;
+}
+
+.scroll-down {
+    color: rgb(214, 225, 65);
+    text-decoration:none;
+    position: absolute;
+    bottom: 100px;
+}
+.veno {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    color: rgb(0, 0, 0);
+}
+
+/menu de navigation/
+
+nav.nav1 {
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+    width: 400px;
+    margin-left: 30px;
+}
+
+nav.nav1 li{
+    color:rgb(199, 14, 14);
+}
+
+
+/*service */
+
+.service {
+    display: flex;
+    justify-content: space-evenly;
+    margin: 30px;
+}
+
+.service-items {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.favoris {
+    font-size: 60px;
+    color: rgb(0, 0, 0);
+
+}
+
+.lu1 {
+    font-weight: 600;
+    width: 100px;
+    text-align: center;
+}
+
+/* best w */
+
+.bw {
+    font-size: 35px;
+    font-family:black_monster;
+    font-weight: 500;
+    position: relative;
+    color: rgb(0, 0, 0);
+}
+
+.v1 ::before {
+    position: absolute;
+    background-color: rgb(59, 3, 110);
+    width: 90px;
+    height: 1px;
+    bottom: 0px;
+}
+
+.v1{
+    margin: 50px;
+}
+
+.best-plant {
+    background-color: #ce9212;
+    min-height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.plant-box {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    min-width: 300px;
+    height: 400px;
+    flex: 1;
+}
+
+.nogrid {
+    min-width: 150px;
+    height: 500px;
+    flex: 1;
+}
+.plant1{
+    background-image: url("../images/zero2.png");
+}
+
+.plant2{
+   background-image: url("../images/kakeguri.jpg");
+}
+
+.plant3 {
+    background-image: url("../images/kirito.jpg");
+}
+
+.plant4 {
+    background-image: url("../images/kirua.jpg");
+}
+
+
+.plant-details {
+    position :absolute;
+    bottom : 0;
+    width: 100%;
+    background-color: #ffffff;
+    padding: 5px 20px;
+}
+
+.plant-name{
+    font-size: 22px;
+    font-weight: 900;
+    line-height: 3px;
+}
+
+.plant-price{
+    color: seagreen;
+    line-height: 3px;
+    font-size: 20px;
+    font-weight: 900;
+}
+
+/* bw */
+
+.allwallpaper {
+    margin: 100px;
+}
+
+.plantgrid1 {
+    background-image: url("../IMAGES/one-piece-luffy-gear-5-3840x2160-10747.jpg");
+}
+
+.plantgrid2 {
+    background-image: url("../IMAGES/yuta-okkotsu-fan-3840x2160-16494.jpg");
+}
+
+.plantgrid3 {
+    background-image: url("../IMAGES/yaqGvs.jpg");
+}
+
+.plantgrid4 {
+    background-image: url("../IMAGES/1315631.png");
+}
+
+.plantgrid5 {
+    background-image: url("../IMAGES/1325724.png");
+}
+
+.plantgrid6 {
+    background-image: url("../IMAGES/1328396.png");
+}
+
+.plantgrid7 {
+    background-image: url("../IMAGES/1353197.png");
+}
+
+.plantgrid8 {
+    background-image: url("../IMAGES/1354199.jpeg");
+}
+
+.plantgrid9 {
+    background-image: url("../IMAGES/demon-slayer-5120x2880-23247.jpg");
+}
+
+.plantgrid10 {
+    background-image: url("../IMAGES/apocalypse-3840x2160-16037.jpg");
+}
+
+.plantgrid11 {
+    background-image: url("../IMAGES/berserk-knight-guts-5120x2880-18713.jpg");
+}
+
+.plantgrid12 {
+    background-image: url("../IMAGES/arcane-league-of-legends-arcane-netflix-series-jinx-vi-3840x2160-7560.jpg");
+}
+
+.plantgrid13 {
+    background-image: url("../IMAGES/dandadan-evil-eye-3840x2160-22717.jpg");
+}
+
+.plantgrid14 {
+    background-image: url("../IMAGES/sung-jinwoo-dope-5120x2880-20241.jpg");
+}
+
+.plantgrid15 {
+    background-image: url("../IMAGES/okarun-dandadan-3840x2160-19863.png");
+}
+
+.plantgrid {
+    display: grid;
+    grid-template-columns: repeat(300px, 1fr));
+    gridtemplate-rows: repeat(300px, 1fr);
+    gap: 20px;
+    margin: 0;
+    padding: 20px;
+}
+
+
+/* pied de page */
+
+
+footer{
+    display: flex;
+    align-items: center;
+    margin: 20px 100px;
+    justify-content: space-between;
+    font-weight: 30px;
+}
+
+footer a.cgv {
+    color: rgb(110, 46, 194);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.luz2 {
+    image
+}
